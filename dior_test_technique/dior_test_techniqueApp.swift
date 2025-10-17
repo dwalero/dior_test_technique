@@ -11,7 +11,7 @@ import SwiftUI
 struct dior_test_techniqueApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SplashView()
         }
     }
 }
